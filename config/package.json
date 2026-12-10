@@ -1,0 +1,15 @@
+{
+  "build": "nwts-59c14b",
+  "stack": [
+    "java",
+    "typescript",
+    "lua"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 792,
+  "rev": "y2ku-68ed"
+}
